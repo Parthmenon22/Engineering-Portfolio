@@ -4,6 +4,19 @@
 
 This project analyses tensile-test data of DOWSIL EI-1184 silicone using Python and Jupyter Notebook.
 
+## Data Source
+
+Dataset: Tensile Tests of DOWSIL EI-1184
+
+Authors:
+Arved Ziebehl, Felix Schweer
+
+Repository:
+Leibniz University Hannover (LUIS)
+
+DOI:
+https://doi.org/10.25835/ku9c7mvk
+
 ## Objectives
 
 - Import tensile-test datasets
