@@ -1,0 +1,12 @@
+Specimen,Calculated E (GPa),Reference E (GPa),R²,Difference (%),Validation Status
+1018_2_Crosshead_Extensometer_displacement_S20 50mm Gage Length ASTM E8 Metals Tension (Extensometer-Crosshead) 281- Test Run 1-Test Run 1-Crosshead data,153.34,163.96,0.99975,6.477189558428888,Moderate Difference
+1018_Crosshead_Extensometer_displacement_S20 50mm Gage Length ASTM E8 Metals Tension (Extensometer-Crosshead) 276- Test Run 1-Test Run 1-Crosshead data,166.71,179.19,0.99957,6.9646743679892795,Moderate Difference
+4130_2_Crosshead_Extensometer_displacement_S20 50mm Gage Length ASTM E8 Metals Tension (Extensometer-Crosshead) 280- Test Run 1-Test Run 1-Crosshead data,146.86,157.12,0.99965,6.530040733197549,Moderate Difference
+4130_Crosshead_Extensometer_displacement_S20 50mm Gage Length ASTM E8 Metals Tension (Extensometer-Crosshead) 274- Test Run 1-Test Run 1-Crosshead data,201.72,276.95,0.99566,27.16374796894746,Requires Investigation
+aluminum_2_Crosshead_Extensometer_displacement_S20 50mm Gage Length ASTM E8 Metals Tension (Extensometer-Crosshead) 279- Test Run 1-Test Run 1,60.9,67.31,0.99836,9.52310206507206,Moderate Difference
+Brass_2_Crosshead_Extensometer_displacement_S20 50mm Gage Length ASTM E8 Metals Tension (Extensometer-Crosshead) 273- Test Run 1-Test Run 1,79.65,97.93,0.99664,18.66639436332074,Requires Investigation
+Brass_3_Crosshead_Extensometer_displacement_S20 50mm Gage Length ASTM E8 Metals Tension (Extensometer-Crosshead) 278- Test Run 1-Test Run 1,95.66,101.69,0.99904,5.929786606352642,Moderate Difference
+BRASS_Crosshead_Extensometer_displacement_S20 50mm Gage Length ASTM E8 Metals Tension (Extensometer-Crosshead) 269- Test Run 1-Test Run 1-Crosshead data,111.72,123.29,0.99719,9.384378295076653,Moderate Difference
+COPPER_Crosshead_Extensometer_displacement_S20 50mm Gage Length ASTM E8 Metals Tension (Extensometer-Crosshead) 272- Test Run 1-Test Run 1-Crosshead data,67.15,102.79,0.99087,34.67263352466193,Requires Investigation
+Crosshead_Aluminum_Extensometer_displacement_S20 50mm Gage Length ASTM E8 Metals Tension (Extensometer-Crosshead) 275- Test Run 1-Test Run 1-Crosshead data,65.78,66.49,0.99987,1.067829748834402,Close Agreement
+Crosshead_Copper_2_Extensometer_displacement_S20 50mm Gage Length ASTM E8 Metals Tension (Extensometer-Crosshead) 277- Test Run 1-Test Run 1-,80.42,85.57,0.99962,6.01846441509874,Moderate Difference
